@@ -88,6 +88,7 @@ The fuel for building AI agents: Large language models, providers, and local inf
 - [Hugging Face](https://huggingface.co/): The essential infrastructure for the machine learning community to host and discover models and datasets.
 - [ModelScope](https://modelscope.cn/): A next-generation collaborative platform for open-source AI models and datasets from Alibaba Cloud.
 - [LM Studio](https://lmstudio.ai/): A user-friendly desktop application for discovering, downloading, and running local LLMs.
+- [ReMynd](https://remyndai.com): macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Prompts & Skill Libraries
 
